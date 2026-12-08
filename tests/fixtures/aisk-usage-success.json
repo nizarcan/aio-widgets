@@ -1,0 +1,46 @@
+{
+  "fetched_at": "2026-10-12T18:00:00.120000000Z",
+  "accounts": [
+    {
+      "id": "claude:personal", "provider": "claude", "name": "personal", "ok": true, "cached": false,
+      "fetched_at": "2026-10-12T18:00:00.100000000Z", "took_ms": 310,
+      "windows": [
+        {"name": "five_hour", "session": true, "used_percent": 12.5, "resets_at": "2026-10-12T21:00:00.244582Z", "limited": false},
+        {"name": "seven_day", "used_percent": 50.3, "resets_at": "2026-10-15T15:00:00.244603Z", "limited": false}
+      ]
+    },
+    {
+      "id": "claude:work", "provider": "claude", "name": "work", "ok": false, "cached": false,
+      "fetched_at": "2026-10-12T18:00:00.090000000Z", "took_ms": 120, "token_expired": true,
+      "error": "access token expired; the provider CLI renews it on its next run (aisk's next ping)",
+      "last_known": {
+        "checked_at": "2026-10-12T17:30:00Z",
+        "windows": [
+          {"name": "five_hour", "session": true, "used_percent": 0, "resets_at": "2026-10-12T22:00:00Z", "limited": false},
+          {"name": "seven_day", "used_percent": 80, "resets_at": "2026-10-16T00:00:00Z", "limited": false}
+        ]
+      }
+    },
+    {
+      "id": "codex:alpha", "provider": "codex", "name": "alpha", "ok": true, "cached": true,
+      "fetched_at": "2026-10-12T17:59:55Z", "took_ms": 840,
+      "windows": [
+        {"name": "five_hour", "session": true, "used_percent": 0, "resets_at": "2026-10-12T23:00:00Z", "limited": false},
+        {"name": "weekly", "used_percent": 92, "resets_at": "2026-10-14T23:06:08Z", "limited": false}
+      ]
+    },
+    {
+      "id": "codex:beta", "provider": "codex", "name": "beta", "ok": false, "cached": false,
+      "fetched_at": "2026-10-12T18:00:00Z", "took_ms": 15000, "error": "usage endpoint returned 500"
+    },
+    {
+      "id": "opencode-go:personal", "provider": "opencode-go", "name": "personal", "ok": true, "cached": false,
+      "fetched_at": "2026-10-12T18:00:00.050000000Z", "took_ms": 225,
+      "windows": [
+        {"name": "rolling", "session": true, "used_percent": 100, "resets_at": "2026-10-12T19:09:48Z", "limited": true},
+        {"name": "weekly", "used_percent": 1, "resets_at": "2026-10-18T00:00:00Z", "limited": false},
+        {"name": "monthly", "used_percent": null, "limited": false}
+      ]
+    }
+  ]
+}

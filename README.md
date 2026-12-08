@@ -8,6 +8,7 @@ handedness setting, uses aligned columns, and supports a compact home-screen vie
 | Widget | Purpose | Minimum AIO version |
 | --- | --- | --- |
 | [OpenCode Go](docs/opencode-go.md) | Rolling, weekly, and monthly Go usage with reset countdowns | 7.6.0 |
+| [AI Usage (aisk)](docs/aisk.md) | Claude, Codex, and OpenCode Go windows for every account on an aisk server | 7.6.0 |
 
 ![OpenCode Go minimized](docs/screenshots/opencode-go-minimized.png)
 

@@ -14,4 +14,5 @@ for script in widgets/*.lua shared/*.lua; do
     "$lua_bin" -e "assert(loadfile('$script'))"
 done
 "$lua_bin" tests/opencode-go.lua
+"$lua_bin" tests/aisk.lua
 python3 -m unittest discover -s tests -p 'test_*.py'
